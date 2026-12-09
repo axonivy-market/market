@@ -31,6 +31,14 @@
   "industry": "Cross-Industry",
   "tags": ["utils"],
   "validate": true,
+  "sunset": {
+    "deprecated": true,
+    "finalVersion": "12.0",
+    "successor": {
+      "description": "The build-in TimerBean is a practical replacement with better integration and execution control.",
+      "url": "https://developer.axonivy.com/doc/14.0/en/reference/process/process-elements/program-start.html#existing-beans"
+    }
+  },
   "mavenArtifacts": [
     {
       "name": "Cron Job Product",
